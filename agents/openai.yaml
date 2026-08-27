@@ -1,0 +1,7 @@
+interface:
+  display_name: "吾爱破解skill"
+  short_description: "从吾爱破解资料提炼可验证的安全研究技能"
+  default_prompt: "使用 $52pojie-skill（吾爱破解skill）从已提供的吾爱破解资料中提炼可直接复用的安全研究技能。"
+
+policy:
+  allow_implicit_invocation: true

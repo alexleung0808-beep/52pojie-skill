@@ -1,0 +1,25 @@
+# Keep private source corpora and local artifacts out of the public repository.
+local/
+corpus/
+articles.jsonl
+*.chm
+*.exe
+*.dll
+*.apk
+*.crx
+*.msi
+*.dmg
+*.iso
+*.ova
+*.vmdk
+*.vdi
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.bz2
+*.xz
+*.pyc
+*.pyo
+.DS_Store
